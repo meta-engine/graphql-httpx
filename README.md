@@ -1,5 +1,19 @@
 # MetaEngine GraphQL Python httpx
 
+<!-- metaengine:distribution -->
+[Package guide](https://www.metaengine.eu/packages/graphql-python-httpx) · [PyPI](https://pypi.org/project/metaengine-graphql-httpx/) · [NuGet engine](https://www.nuget.org/packages/MetaEngine.Python.GraphQL.Httpx)
+
+## Pinned MetaEngine CLI
+
+For `graphql/python-httpx` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
+
+```sh
+npm install --save-dev --save-exact @metaengine/cli@0.1.1
+```
+
+Use the repository-local `./node_modules/.bin/metaengine` command.
+<!-- /metaengine:distribution -->
+
 [![PyPI version](https://img.shields.io/pypi/v/metaengine-graphql-httpx.svg)](https://pypi.org/project/metaengine-graphql-httpx/)
 [![Python versions](https://img.shields.io/pypi/pyversions/metaengine-graphql-httpx.svg)](https://pypi.org/project/metaengine-graphql-httpx/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
